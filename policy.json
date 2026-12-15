@@ -1,0 +1,67 @@
+{
+  "format": "hans-factory-policy/1",
+  "competition": "video-5",
+  "hosts": [
+    "app.joinhans.io",
+    "github.com",
+    "joinhans.io",
+    "nodejs.org",
+    "registry.npmjs.org",
+    "www.joinhans.io"
+  ],
+  "packages": [],
+  "limits": {
+    "maxFileBytes": 100000,
+    "maxLockfileBytes": 2000000,
+    "maxChangedFiles": 100,
+    "maxCodeLineLength": 500,
+    "maxBlobChars": 200,
+    "testTimeoutMs": 60000,
+    "outputBytes": 1000000,
+    "coverageLines": 80,
+    "minEdgeTests": 3
+  },
+  "style": {
+    "finalNewline": true,
+    "trailingSpace": false,
+    "tabs": false,
+    "maxLineLength": 120
+  },
+  "steps": [],
+  "publicTests": {
+    "tests/public/edit.test.mjs": {
+      "tests": 1,
+      "sha256": "bf5b9c5fd492d254421651ff848f2519e5300c3e6a05a82fad7adc1471749497"
+    },
+    "tests/public/review.test.mjs": {
+      "tests": 1,
+      "sha256": "57a76540e7ecaf41da0abb051c2779c05b7e39b1670eb9845629f48313bc833f"
+    }
+  },
+  "tasks": {
+    "VM-EDIT": {
+      "kind": "build",
+      "paths": [
+        "film/**"
+      ],
+      "packages": [],
+      "dependsOn": [],
+      "tests": [
+        "tests/public/edit.test.mjs"
+      ]
+    },
+    "VM-QC": {
+      "kind": "assemble",
+      "paths": [
+        "review/**"
+      ],
+      "packages": [],
+      "dependsOn": [
+        "VM-EDIT"
+      ],
+      "tests": [
+        "tests/public/review.test.mjs"
+      ]
+    }
+  }
+}
