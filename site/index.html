@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HANS film review</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;text-align:center;background:#02050d;color:#eef4ff;font:15px/1.4 'Space Grotesk',sans-serif}
+  main{padding:12px 0 24px;width:min(94%,540px);margin:auto}
+  canvas{display:block;margin:auto;width:min(100%,(100dvh - 150px)*9/16);aspect-ratio:9/16;border-radius:12px}
+  section{display:flex;align-items:center;gap:12px;margin:12px 0}
+  button{font:inherit;font-weight:bold;color:#071027;background:#cfe3ff;border:0;border-radius:30px;
+    min-width:74px;min-height:44px;cursor:pointer}
+  input{flex:1;min-width:40px;accent-color:#62a0ff}
+  output{font-variant-numeric:tabular-nums}
+  p{margin:8px auto;color:#b3c4e2}
+  code{display:block;overflow-wrap:anywhere;user-select:all;color:#94c3ff}
+  a{color:#94c3ff;display:inline-block;padding:12px}
+</style>
+<main>
+  <canvas width="1080" height="1920" aria-label="Vertical film preview"></canvas>
+  <section>
+    <button disabled>Play</button>
+    <input aria-label="Frame" type="range" min="0" max="0" value="0" disabled>
+    <output></output>
+  </section>
+  <p id="cue"></p>
+  <p id="status" role="status">Loading the local edit…</p>
+  <code></code>
+  <a href="?sample">Watch the HANS sample</a>
+</main>
+<script type="module" src="player.mjs"></script>
+</html>

@@ -1,0 +1,35 @@
+{
+  "number": 6,
+  "start": 47,
+  "end": 58,
+  "background": "#071027",
+  "layers": [],
+  "captions": [
+    [
+      47,
+      49,
+      "HANS grades accepted work."
+    ],
+    [
+      49.25,
+      51.5,
+      "If your reward is approved,"
+    ],
+    [
+      51.5,
+      53.25,
+      "you can claim UBAI."
+    ],
+    [
+      54,
+      55.5,
+      "Open the Factory"
+    ],
+    [
+      55.5,
+      57,
+      "and pick a build."
+    ]
+  ],
+  "sound": []
+}

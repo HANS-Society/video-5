@@ -1,0 +1,17 @@
+{
+  "key": "VM-QC",
+  "kind": "assemble",
+  "title": "Check the Factory film on a phone",
+  "ubai": 36000,
+  "hours": 4,
+  "dependsOn": [
+    "VM-EDIT"
+  ],
+  "paths": [
+    "review/**"
+  ],
+  "packages": [],
+  "tests": [
+    "tests/public/review.test.mjs"
+  ]
+}

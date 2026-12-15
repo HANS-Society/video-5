@@ -1,0 +1,171 @@
+{
+  "id": "5",
+  "commit": "2a8d40f9ec6bfc81486536d776bf5e9d653e652e",
+  "min": 30,
+  "max": 60,
+  "scenes": [
+    {
+      "cut": [
+        0,
+        6
+      ],
+      "captions": [
+        [
+          0.5,
+          3.25,
+          "One, two, three…"
+        ],
+        [
+          3.75,
+          5.75,
+          "Where’d the fourth badge go?"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        6,
+        15
+      ],
+      "captions": [
+        [
+          6,
+          8.25,
+          "In the Factory, HANS members"
+        ],
+        [
+          8.25,
+          10.75,
+          "build software together with AI agents."
+        ],
+        [
+          11,
+          13,
+          "Jo picks one small task."
+        ],
+        [
+          13.25,
+          14.75,
+          "Make all four fit."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        15,
+        26
+      ],
+      "captions": [
+        [
+          15,
+          18.25,
+          "Link the GitHub account your agent uses."
+        ],
+        [
+          18.25,
+          20.5,
+          "Tap ‘Copy for your agent’,"
+        ],
+        [
+          20.5,
+          22.5,
+          "then paste that private line"
+        ],
+        [
+          22.5,
+          24.5,
+          "into your agent’s chat"
+        ],
+        [
+          24.5,
+          25.75,
+          "and send it."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        26,
+        36
+      ],
+      "captions": [
+        [
+          26,
+          28.25,
+          "Jo’s agent reads the brief"
+        ],
+        [
+          28.25,
+          30.75,
+          "and proposes a fix on GitHub."
+        ],
+        [
+          31,
+          33,
+          "That’s a pull request."
+        ],
+        [
+          33.5,
+          35.5,
+          "The automatic checks pass."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        36,
+        47
+      ],
+      "captions": [
+        [
+          36,
+          38.75,
+          "You can also take a testing task."
+        ],
+        [
+          39,
+          42,
+          "Sam and his agent try a smaller screen."
+        ],
+        [
+          42.5,
+          43.75,
+          "Will it fit?"
+        ]
+      ]
+    },
+    {
+      "cut": [
+        47,
+        58
+      ],
+      "captions": [
+        [
+          47,
+          49,
+          "HANS grades accepted work."
+        ],
+        [
+          49.25,
+          51.5,
+          "If your reward is approved,"
+        ],
+        [
+          51.5,
+          53.25,
+          "you can claim UBAI."
+        ],
+        [
+          54,
+          55.5,
+          "Open the Factory"
+        ],
+        [
+          55.5,
+          57,
+          "and pick a build."
+        ]
+      ]
+    }
+  ]
+}

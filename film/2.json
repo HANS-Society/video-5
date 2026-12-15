@@ -1,0 +1,30 @@
+{
+  "number": 2,
+  "start": 6,
+  "end": 15,
+  "background": "#071027",
+  "layers": [],
+  "captions": [
+    [
+      6,
+      8.25,
+      "In the Factory, HANS members"
+    ],
+    [
+      8.25,
+      10.75,
+      "build software together with AI agents."
+    ],
+    [
+      11,
+      13,
+      "Jo picks one small task."
+    ],
+    [
+      13.25,
+      14.75,
+      "Make all four fit."
+    ]
+  ],
+  "sound": []
+}

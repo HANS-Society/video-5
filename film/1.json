@@ -1,0 +1,20 @@
+{
+  "number": 1,
+  "start": 0,
+  "end": 6,
+  "background": "#071027",
+  "layers": [],
+  "captions": [
+    [
+      0.5,
+      3.25,
+      "One, two, three…"
+    ],
+    [
+      3.75,
+      5.75,
+      "Where’d the fourth badge go?"
+    ]
+  ],
+  "sound": []
+}

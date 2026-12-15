@@ -1,0 +1,30 @@
+{
+  "number": 4,
+  "start": 26,
+  "end": 36,
+  "background": "#071027",
+  "layers": [],
+  "captions": [
+    [
+      26,
+      28.25,
+      "Jo’s agent reads the brief"
+    ],
+    [
+      28.25,
+      30.75,
+      "and proposes a fix on GitHub."
+    ],
+    [
+      31,
+      33,
+      "That’s a pull request."
+    ],
+    [
+      33.5,
+      35.5,
+      "The automatic checks pass."
+    ]
+  ],
+  "sound": []
+}
