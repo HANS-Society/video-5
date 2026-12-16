@@ -1,39 +1,39 @@
 {
-  "cut": "",
-  "browser": "",
-  "width": null,
-  "verdict": "",
-  "tldr": "",
+  "cut": "d0f1a05a3d89259d9bf4e4bc7010c351cb50b62e3fac329460b89d16d90162dc",
+  "browser": "Brave (Chromium 159, isolated profile, 390 × 844 CSS px)",
+  "width": 390,
+  "verdict": "ready",
+  "tldr": "Ready for studio finishing. On mute I could tell Jo’s agent proposed a fix and Sam asked his agent to test it. A newcomer can pick a build, link the GitHub account their agent uses, copy the private line into chat and send it, or choose a testing task. I checked cue timing against the silent picture.",
   "notes": [
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 3.5,
+      "saw": "The agent’s light hits bare glass just to the right of the square. The star has slipped out as the phone turns upright. Three rings stay lit and the agent frowns.",
+      "check": "The rings match the C4, E4 and G4 cues at 0.50, 1.50 and 2.50. Count one word per beat and leave 3.50 for the hollow tick. The missed tap reads even on mute."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 13.7,
+      "saw": "The phone shrinks into a card marked “Example”. Jo’s striped portrait sits below “Fit all four badges on mobile”. The star points to “Send my agent” as the button dips and the card opens.",
+      "check": "The tap and paper cues match the button dip and snap. “Example” distinguishes the demo from a live task. All 23 signed captions fit a timed local read-aloud with a brisk “Make all four fit.” I could read them at 320 px too. No arms, cuffs or fingers move in any of the six scenes."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 24.87,
+      "saw": "After “Link GitHub”, the links close and a tick appears. “Copy for your agent” produces a star-sealed envelope. It rests in the chat field until the send arrow pulses.",
+      "check": "The link tick, paper lift, paste at 21.18 and send at 24.86 are distinct beats. The pause makes it clear that pasting alone won’t send anything. I stepped through every frame of the fold and flight. No private text shows."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 28.4,
+      "saw": "The star seal opens onto blank paper under “Pull request”. Before and After are equally wide. Only on the right does the full-size star drop below the circle. Its ring stays dark through “Checks passed”.",
+      "check": "The inside stays blank frame by frame. The paper cues follow the split. The brush roll ends at 35.25 and the result is visible at 35.27. The comparison explains the fix while saving the fourth note for the test."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 43,
+      "saw": "Sam, in dots, asks “Try a smaller screen.” The agent replies “On it!” and flies in. Its two beams pull the sides inward. At 43 the old outline shows how much narrower the phone is. The star teeters on the rim, drops below the circle and lights. The agent reports “All four fit!”",
+      "check": "Sam asks and the agent runs all four tests, clear on mute. The backbeat clears for the scans at 42, 43 and 44. The star’s ring is dark at 44.97 and gold at 45.00. All four stay lit to the cut. The three messages are visual only, leaving 45–47 clear for C5 alone."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 52.63,
+      "saw": "The lit star carries back to Jo. Accepted and Graded precede the page turn to Approved. Claim sits untouched beside UBAI. Sam’s phone turns face-on to “The Factory”, “Pick a build” and app.joinhans.io/factory.",
+      "check": "“If” keeps the reward conditional. There’s no press or click cue. The address stays still and readable on one line for all 120 frames from 54 to 58. The rings follow C4, E4, G4 and C5 left to right. Captions clear at 57 for the final bell."
     }
   ],
   "corrections": []
